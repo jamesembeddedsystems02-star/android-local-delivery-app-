@@ -1,6 +1,6 @@
-# Local Bazaar
+# Local Bazaar — Android Local Grocery Delivery Marketplace Demo
 
-Order from shops nearby; each shop delivers its own orders. One Android app for customers and shop owners.
+Android marketplace demo for local grocery and shop delivery: customer and merchant screens, carts, order workflows, Capacitor and Supabase/PostgreSQL schema. Each shop delivers its own orders.
 
 **Status: demo.** Shops, prices and orders are samples stored on the phone. The database schema is written and tested but the app is not connected to it yet.
 
